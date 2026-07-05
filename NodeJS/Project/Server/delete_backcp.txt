@@ -1,0 +1,43 @@
+Node Project (Server)
+- ExpressJS
+- MongoDB
+- Mongoose
+
+Node Project
+    npm node package manager
+    npm init 
+    npm init -y
+    npm install express --save
+    npm i
+    npm uninstall
+
+Server - NodeJS
+    -ExpressJS App    
+
+ Clinet Request => Server => Processing => Response => Clinet
+
+REST FuLL Request 
+
+ Get
+ Post
+ Patch (PUT)
+ Delete
+
+Head Option LINK, UNINK
+
+
+
+
+
+
+    - console.clear()
+    - console.log()
+
+Set-ExecutionPolicy Restricted 
+Set-ExecutionPolicy Unrestricted
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+PowerShell - Administrator Mode
+
+
+
+

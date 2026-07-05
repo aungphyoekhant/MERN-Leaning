@@ -1,0 +1,179 @@
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:32:49 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:34:15 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:36:11 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:38:48 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:39:12 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:39:15 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:42:15 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:42:57 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:44:11 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:45:16 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:46:57 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:49:09 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:50:05 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:51:09 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:59:12 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:59:23 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-19 03:59:28 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 08:35:26 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 08:48:31 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 08:54:18 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 08:54:29 AM"}
+{"level":"error","message":"Global Error: Cannot read properties of undefined (reading 'name')","timestamp":"2026-06-20 08:54:38 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 08:55:34 AM"}
+{"level":"error","message":"Global Error: Cannot read properties of undefined (reading 'name')","timestamp":"2026-06-20 08:56:14 AM"}
+{"level":"error","message":"Global Error: Cannot read properties of undefined (reading 'name')","timestamp":"2026-06-20 08:56:50 AM"}
+{"level":"error","message":"Global Error: Cannot read properties of undefined (reading 'name')","timestamp":"2026-06-20 08:56:53 AM"}
+{"level":"error","message":"Global Error: Cannot read properties of undefined (reading 'name')","timestamp":"2026-06-20 08:57:22 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:04:21 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:04:35 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:05:05 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:05:40 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:13:27 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:02:43:30 +0000] \"POST /api/posts HTTP/1.1\" 404 149 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 09:13:30 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:13:45 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:14:07 AM"}
+{"level":"error","message":"Global Error: \nInvalid `prisma.post.create()` invocation in\nC:\\Users\\Dell\\Desktop\\Task_eg\\php_express_orm\\controllers\\post.ts:10:37\n\n   7 const { name } = req.body;\n   8 const image = req.file ? `/public/${req.file.filename}` : \"\"; // path ကို DB ထဲသိမ်းဖို့\n   9 \n→ 10 const newPost = await prisma.post.create({\n       data: {\n         image: \"/public/1781923471493-423942541.jpg\",\n     +   name: String\n       }\n     })\n\nArgument `name` is missing.","timestamp":"2026-06-20 09:14:32 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:15:34 AM"}
+{"level":"error","message":"Global Error: \nInvalid `prisma.post.create()` invocation in\nC:\\Users\\Dell\\Desktop\\Task_eg\\php_express_orm\\controllers\\post.ts:10:37\n\n   7 const { name } = req.body;\n   8 const image = req.file ? `/public/${req.file.filename}` : \"\"; // path ကို DB ထဲသိမ်းဖို့\n   9 \n→ 10 const newPost = await prisma.post.create({\n       data: {\n         image: \"/public/1781923537364-588008944.jpg\",\n     +   name: String\n       }\n     })\n\nArgument `name` is missing.","timestamp":"2026-06-20 09:15:37 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:17:44 AM"}
+{"level":"error","message":"Global Error: \nInvalid `prisma.post.create()` invocation in\nC:\\Users\\Dell\\Desktop\\Task_eg\\php_express_orm\\controllers\\post.ts:12:37\n\n   9 \n  10 console.log({ name, image });\n  11 \n→ 12 const newPost = await prisma.post.create({\n       data: {\n         image: \"/public/1781923671686-483746502.jpg\",\n     +   name: String\n       }\n     })\n\nArgument `name` is missing.","timestamp":"2026-06-20 09:17:52 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:18:24 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:23:08 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:29:27 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:02:59:29 +0000] \"POST /api/posts HTTP/1.1\" 404 149 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 09:29:29 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:02:59:35 +0000] \"POST /api/posts HTTP/1.1\" 404 149 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 09:29:35 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:02:59:51 +0000] \"POST /api/posts HTTP/1.1\" 404 149 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 09:29:51 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:30:49 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:03:00:51 +0000] \"POST /api/posts HTTP/1.1\" 404 149 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 09:30:51 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:32:10 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:34:19 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:34:21 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:34:44 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:35:26 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:41:04 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:03:11:42 +0000] \"GET /public/1781925067743-730065150.jpg HTTP/1.1\" 404 173 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 09:41:42 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:03:12:13 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"http://localhost:8000/1781925067743-730065150.jpg\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\"","timestamp":"2026-06-20 09:42:13 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:42:39 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:44:53 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:44:57 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:45:50 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:46:14 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:50:19 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 09:51:00 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:40:32 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:40:46 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:44:37 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:50:32 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:52:28 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:54:10 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 10:54:23 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:00:00 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:00:10 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:00:56 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:00:58 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:01:13 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:03:30 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:03:56 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:04:21 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:04:56 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:05:19 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:08:28 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:09:04 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:11:19 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:12:05 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:12:24 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:04:43:33 +0000] \"GET /v1781930565/posts/swjlken2dfhd4nutro5v.jpg HTTP/1.1\" 404 181 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\"","timestamp":"2026-06-20 11:13:33 AM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:04:44:44 +0000] \"GET /https://res.cloudinary.com/dd4ufwn6v/image/upload/v1781930643/posts/zygljfpqjjakhfmniilm.jpg HTTP/1.1\" 404 231 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\"","timestamp":"2026-06-20 11:14:44 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:19:34 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:21:13 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:23:14 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:23:24 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 11:23:26 AM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:21:17 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:39:09 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:39:30 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:48:02 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:48:22 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:49:20 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:50:02 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:52:07 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:52:16 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:53:10 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:53:51 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:54:07 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:54:52 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:06:25:02 +0000] \"POST /api/posts/1 HTTP/1.1\" 404 151 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 12:55:02 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:56:31 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:06:26:32 +0000] \"POST /api/posts/1 HTTP/1.1\" 404 151 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 12:56:32 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:57:09 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 12:57:55 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:00:11 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:00:15 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:00:24 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:00:40 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:00:44 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:01:13 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:02:16 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:07:00 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:12:39 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:16:41 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:19:37 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 01:20:28 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:07:07 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:07:28 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:07:37:36 +0000] \"DELETE /api/posts/11 HTTP/1.1\" 404 154 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 02:07:36 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:07:38:07 +0000] \"DELETE /api/posts/11 HTTP/1.1\" 404 154 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 02:08:07 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:07:38:16 +0000] \"DELETE /api/posts/5 HTTP/1.1\" 404 153 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 02:08:16 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:09:10 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:09:15 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:09:18 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:09:22 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:07:39:25 +0000] \"DELETE /api/posts/5 HTTP/1.1\" 404 153 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 02:09:25 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:10:27 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:10:36 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:46:01 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:46:10 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:46:34 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:47:00 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:47:26 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:47:52 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 02:50:47 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:02:41 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:04:12 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:06:41 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:07:10 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:09:10 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:08:40:30 +0000] \"GET /1781925067743-730065150.jpg/ HTTP/1.1\" 404 167 \"-\" \"node-fetch\"","timestamp":"2026-06-20 03:10:30 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:22:22 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:24:04 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:26:50 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:08:57:34 +0000] \"DELETE /api/users20 HTTP/1.1\" 404 153 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 03:27:34 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:29:20 PM"}
+{"level":"error","message":"::1 - - [20/Jun/2026:08:59:22 +0000] \"DELETE /api/users20 HTTP/1.1\" 404 153 \"-\" \"PostmanRuntime/7.54.0\"","timestamp":"2026-06-20 03:29:22 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:41:34 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:42:59 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:44:48 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:48:11 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 03:48:41 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-20 05:55:09 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:01:08 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:06:02 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:10:57 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:15:03 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:17:44 PM"}
+{"level":"error","message":"::1 - - [21/Jun/2026:06:48:48 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"http://localhost:8000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\"","timestamp":"2026-06-21 01:18:48 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:20:55 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:25:45 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:26:44 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:33:41 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:57:31 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 01:57:41 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 02:08:04 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 02:13:07 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 02:40:37 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 02:43:01 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 02:44:29 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 05:08:57 PM"}
+{"level":"error","message":"::1 - - [21/Jun/2026:10:39:38 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"http://localhost:8000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\"","timestamp":"2026-06-21 05:09:38 PM"}
+{"level":"info","message":"Server is running at http://localhost:8000","timestamp":"2026-06-21 05:10:31 PM"}

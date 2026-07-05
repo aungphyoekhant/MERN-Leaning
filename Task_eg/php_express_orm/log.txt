@@ -1,0 +1,2 @@
+rm logs/*.log // ClI Deleted Log File,
+Manual ဖျက်လဲရတယ်---
